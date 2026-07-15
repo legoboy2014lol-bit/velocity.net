@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Velocity - A modern Roblox script library for discovering and sharing open-source Lua scripts">
+    <title>Velocity - Roblox Script Library</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/prism.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="navbar-container">
+            <div class="navbar-logo">
+                <a href="/velocity.net/">
+                    <div class="logo-icon">RL</div>
+                    <span class="logo-text">Velocity</span>
+                </a>
+            </div>
+
+            <div class="navbar-search">
+                <input type="text" id="searchInput" placeholder="Search scripts..." class="search-input">
+                <span class="search-icon">🔍</span>
+            </div>
+
+            <div class="navbar-actions">
+                <button class="btn btn-primary" onclick="location.href='/velocity.net/submit.html'">+ Submit Script</button>
+                <button class="btn btn-secondary" onclick="toggleTheme()">🌙</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Discover & Share <span class="gradient-text">Roblox Scripts</span></h1>
+            <p>Explore thousands of open-source Lua scripts for your Roblox games. Copy, modify, and share with the community.</p>
+            <div class="hero-buttons">
+                <button class="btn btn-primary btn-lg" onclick="location.href='/velocity.net/submit.html'">Share Your Script</button>
+                <button class="btn btn-outline btn-lg" onclick="document.getElementById('categoriesSection').scrollIntoView({behavior: 'smooth'})">Browse Scripts</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories -->
+    <section id="categoriesSection" class="categories-section">
+        <div class="container">
+            <div class="category-filter">
+                <button class="category-btn active" onclick="filterScripts('All')">All</button>
+                <button class="category-btn" onclick="filterScripts('Admin')">Admin</button>
+                <button class="category-btn" onclick="filterScripts('UI')">UI</button>
+                <button class="category-btn" onclick="filterScripts('Gameplay')">Gameplay</button>
+                <button class="category-btn" onclick="filterScripts('Visuals')">Visuals</button>
+                <button class="category-btn" onclick="filterScripts('Utility')">Utility</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Scripts Grid -->
+    <section class="scripts-section">
+        <div class="container">
+            <div id="scriptsGrid" class="scripts-grid">
+                <!-- Scripts will be loaded here -->
+            </div>
+            <div id="loadingSpinner" class="loading-spinner">
+                <div class="spinner"></div>
+                <p>Loading scripts...</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>About Velocity</h4>
+                    <p>A modern platform for discovering and sharing open-source Roblox scripts.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Links</h4>
+                    <ul>
+                        <li><a href="#">Documentation</a></li>
+                        <li><a href="#">GitHub</a></li>
+                        <li><a href="#">Discord</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="#">Terms</a></li>
+                        <li><a href="#">Privacy</a></li>
+                        <li><a href="#">License</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Velocity. All rights reserved. | Built with ❤️ for the Roblox community</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/prism.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
